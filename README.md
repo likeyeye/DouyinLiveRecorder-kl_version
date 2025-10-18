@@ -1,0 +1,2 @@
+# DouyinLiveRecorder-kl_version
+可循环值守和多人录制的直播录制软件
